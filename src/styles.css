@@ -1,0 +1,18 @@
+html {
+    background-image: url(https://hang.hu/data/generated/articles/166/1668/article-166830/jf_focuspointscale_w1392_fx0_fy0.webp?key=MTgyYzA2NzRlOGUwZTRhYTc1OTI3MTFhY2E1YTU4YzM0Y2I0MGUyZDJmOTU2NjQyYmZmZjg5ZDNjY2ZhNzUyOQ==&v=1778786357);
+    background-repeat: no-repeat;
+}
+
+#content>* {
+    background-color: rgba(255, 255, 255, 0.443);
+}
+
+.food {
+    border: 10px ridge grey;
+}
+
+.text {
+    color: aquamarine;
+    background-color: rgba(58, 58, 55, 0.748);
+    /* nem eleg prios */
+}
